@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТРПО — Учебный курс</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="#about"><img src="images/logo.svg" alt="Логотип курса ТРПО" width="90" height="52"> <span>ТРПО / Практика 01</span></a><nav aria-label="Основная навигация"><a href="#about">О курсе</a><a href="#tracks">Направления</a><a href="#schedule">Расписание</a><a href="#signup">Регистрация</a></nav></div></header>
+<main id="main" class="container">
+<section id="about" class="hero"><div><p class="eyebrow">Технологии разработки ПО</p><h1>Основы веб-разработки</h1><p>Учебный курс по HTML, CSS, инструментам разработки и доступности веб-интерфейсов.</p><a class="cta" href="#tracks">Изучить направления</a></div><img src="images/cover.svg" alt="Иллюстрация структуры страницы HTML и CSS" width="900" height="520"></section>
+<section id="tracks"><h2>Направления</h2><p>Шесть тем из исходного файла content.csv.</p><div class="cards"><article class="card"><span class="category">Основа</span><h3>HTML</h3><p>Структура и семантика документа</p><p class="value">Значение: <strong>8</strong></p></article>
+<article class="card"><span class="category">Оформление</span><h3>CSS</h3><p>Стили и адаптивность</p><p class="value">Значение: <strong>9</strong></p></article>
+<article class="card"><span class="category">Инструменты</span><h3>Git</h3><p>История изменений</p><p class="value">Значение: <strong>7</strong></p></article>
+<article class="card"><span class="category">HTML</span><h3>Forms</h3><p>Пользовательский ввод</p><p class="value">Значение: <strong>6</strong></p></article>
+<article class="card"><span class="category">Качество</span><h3>Accessibility</h3><p>Доступность интерфейса</p><p class="value">Значение: <strong>10</strong></p></article>
+<article class="card"><span class="category">Проверка</span><h3>DevTools</h3><p>Исследование DOM и стилей</p><p class="value">Значение: <strong>8</strong></p></article></div></section>
+<section id="schedule"><h2>Расписание</h2><p>Перечень учебных тем. В исходных данных нет дат и времени; числовой столбец соответствует полю value.</p><div class="table-wrap"><table><caption>Темы курса и значения из dataset</caption><thead><tr><th scope="col">№</th><th scope="col">Тема</th><th scope="col">Категория</th><th scope="col">Значение</th></tr></thead><tbody><tr><td>1</td><th scope="row">HTML</th><td>Основа</td><td>8</td></tr>
+<tr><td>2</td><th scope="row">CSS</th><td>Оформление</td><td>9</td></tr>
+<tr><td>3</td><th scope="row">Git</th><td>Инструменты</td><td>7</td></tr>
+<tr><td>4</td><th scope="row">Forms</th><td>HTML</td><td>6</td></tr>
+<tr><td>5</td><th scope="row">Accessibility</th><td>Качество</td><td>10</td></tr>
+<tr><td>6</td><th scope="row">DevTools</th><td>Проверка</td><td>8</td></tr></tbody></table></div></section>
+<section id="signup"><h2>Регистрация</h2><p>Демонстрационная форма с проверкой HTML. Данные не отправляются на сервер.</p><form action="#signup" method="get"><div class="fields"><div><label for="name">Имя</label><input id="name" type="text" required minlength="2" maxlength="60" autocomplete="name"></div><div><label for="email">Электронная почта</label><input id="email" type="email" required autocomplete="email"></div><div><label for="age">Возраст</label><input id="age" type="number" min="16" max="100" required></div><div><label for="track">Направление</label><select id="track" required><option value="">Выберите тему</option><option value="1">HTML</option><option value="2">CSS</option><option value="3">Git</option><option value="4">Forms</option><option value="5">Accessibility</option><option value="6">DevTools</option></select></div></div><label for="comment">Комментарий (необязательно)</label><textarea id="comment" rows="4" maxlength="500"></textarea><button type="submit">Проверить регистрацию</button></form></section>
+</main><footer><div class="container">ТРПО · Практическая работа №1 · HTML и CSS</div></footer>
+</body></html>
